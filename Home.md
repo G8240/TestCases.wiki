@@ -7,9 +7,9 @@ Date: 22.1.2015
 Search function testing
 
 ### Pre State:  
-Firefox 
-User: asdf@asdf.fi
-Pass: jorma666
+Firefox  
+User: asdf@asdf.fi  
+Pass: jorma666   
 
 ### Test Case Steps:  
 
