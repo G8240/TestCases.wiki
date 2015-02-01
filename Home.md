@@ -23,5 +23,33 @@ Pass: jorma666
 
 If all search results are correct: PASS , otherwise: FAIL
   
+## Test Case 2(FAILED 7/10)
 
+Test Case ID: 02  
+Test Case writer: Timo Jetsonen  
+Date: 01.02.2015
 
+AMD Phenom(tm) X6 1055T 2.80GHz
+8Gt RAM
+Windows 7 64-bit
+
+Selecting multiple boards and opening one of them
+
+### Pre State:  
+Firefox  
+User: asdf@asdf.fi  
+Pass: jorma666
+Signed in to Contriboard using above info
+20 different boards created   
+
+### Test Case Steps: 
+
+1. Select 10-15 boards out of 20 by pressing the icon in the upper right corner of every board.
+2. Click in the middle of one of the selected boards in order to open it.
+3. Try to select other boards in rapid succession immediately after step 2.
+4. Check if any of the boards displays
+5. Repeat steps 1-4 10 times
+
+If boards open up and are displayed correctly: PASS otherwise FAIL
+
+Test failed 7/10. The board layout freezes and requires log out in order to restore functionality.
