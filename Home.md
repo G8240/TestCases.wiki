@@ -115,7 +115,7 @@ If the layout stays in comprehensible order considering the placement of element
 PASS, although on very small window sizes, the leftmost toolbar gets hidden away, without possibility for scrolling up and down to reveal it and the question mark icon overlaps other icons on the toolbar.  
 
 
-## Test Case 5()
+## Test Case 5(FAILED)
 
 Test Case ID: 05  
 Test Case writer: Timo Jetsonen  
@@ -125,7 +125,7 @@ AMD Phenom(tm) X6 1055T 2.80GHz
 8Gt RAM  
 Windows 7 64-bit      
 
-Typing ticket headings 200 characters long.  
+Typing ticket headings ~200 characters long.  
 
 ### Pre State:  
 Firefox  
@@ -136,9 +136,11 @@ At least one board is created.
 
 ### Test Case Steps:
 
-1. Select one board by clicking in the middle of it in order to display it.
+1. Select a board by clicking in the middle of it in order to display it.
 2. User clicks the Create Ticket button located in upper right corner of the layout. 
-3. Type into the heading field a text 200 characters long and press Create button.
+3. Type into the heading field a text ~200 characters long (with spaces or without) and press Create button.
 4. Repeat steps 2-3 10 times.
 
-If the ticket appears and is displayed properly without any problems: PASS , otherwise FAIL.   
+If the ticket appears and is displayed properly without any problems: PASS , otherwise FAIL.  
+
+FAILED, if the heading includes spaces, the text is properly shortened and cut, but when the heading has no spaces, it escapes the ticket element everytime.     
