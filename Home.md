@@ -87,4 +87,21 @@ If the ticket appears correctly on the board everytime: PASS, otherwise FAIL
 
 PASS  
 
+## Test Case 4()
+
+Test Case ID: 04  
+Test Case writer: Timo Jetsonen  
+Date: 01.02.2015
+
+AMD Phenom(tm) X6 1055T 2.80GHz  
+8Gt RAM  
+Windows 7 64-bit      
+
+Selecting multiple boards and opening one of them  
+
+### Pre State:  
+Firefox  
+User: asdf@asdf.fi  
+Pass: jorma666  
+Signed in to Contriboard using above info  
 
