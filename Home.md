@@ -108,5 +108,5 @@ Signed in to Contriboard using above info
 ### Test Case Steps:
 1. Click your browser to windowed mode by pressing the middle top right button on firefox  
 2. Drag the edges of your browser to make it around 50% of fullscreen size and observe changes in the layout.  
-3. 
-3.
+3. Drag the edges again to make it even smaller horizontally and vertically and again observe the changes in the layout.
+4. 
