@@ -50,6 +50,6 @@ Signed in to Contriboard using above info
 4. Check if any of the boards displays
 5. Repeat steps 1-4 10 times
 
-If boards open up and are displayed correctly: PASS otherwise FAIL
+If boards open up and are displayed correctly every time: PASS otherwise FAIL
 
 Test failed 7/10. The board layout freezes and requires log out in order to restore functionality.
