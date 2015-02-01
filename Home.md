@@ -97,7 +97,7 @@ AMD Phenom(tm) X6 1055T 2.80GHz
 8Gt RAM  
 Windows 7 64-bit      
 
-Testing layout scalability on firefox  
+Testing layout scalability on firefox 
 
 ### Pre State:  
 Firefox  
@@ -106,4 +106,5 @@ Pass: jorma666
 Signed in to Contriboard using above info  
 
 ### Test Case Steps:
-1.
+1. Click your browser to windowed mode by pressing the middle top right button on firefox  
+2. 
