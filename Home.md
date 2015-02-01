@@ -125,7 +125,7 @@ AMD Phenom(tm) X6 1055T 2.80GHz
 8Gt RAM  
 Windows 7 64-bit      
 
-Typing ticket headings over 200 characters long.  
+Typing ticket headings 200 characters long.  
 
 ### Pre State:  
 Firefox  
@@ -138,5 +138,7 @@ At least one board is created.
 
 1. Select one board by clicking in the middle of it in order to display it.
 2. User clicks the Create Ticket button located in upper right corner of the layout. 
-3. Type into the heading field a text over 200 characters long and press Create button.
-4. 
+3. Type into the heading field a text 200 characters long and press Create button.
+4. Repeat steps 2-3 10 times.
+
+If the ticket appears and is displayed properly without any problems: PASS , otherwise FAIL.   
