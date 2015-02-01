@@ -56,7 +56,7 @@ If boards open up and are displayed correctly every time: PASS otherwise FAIL
 
 Test failed 7/10. The board layout freezes and requires log out in order to restore functionality.  
 
-## Test Case 3()
+## Test Case 3(PASSED)
 
 Test Case ID: 03  
 Test Case writer: Timo Jetsonen  
@@ -84,3 +84,7 @@ Pass: jorma666
 5. Repeat steps 2-5 10 times. 
 
 If the ticket appears correctly on the board everytime: PASS, otherwise FAIL
+
+PASS  
+
+
