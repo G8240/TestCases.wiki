@@ -23,7 +23,7 @@ Pass: jorma666
 
 If all search results are correct: PASS , otherwise: FAIL  
 
-PASS
+
   
 ## Test Case 2(FAILED 7/10)
 
@@ -85,7 +85,7 @@ Pass: jorma666
 
 If the ticket appears correctly on the board everytime: PASS, otherwise FAIL
 
-PASS  
+ 
 
 ## Test Case 4(PASSED)
 
