@@ -112,5 +112,24 @@ Signed in to Contriboard using above info
 
 If the layout stays in comprehensible order considering the placement of elements, at least on 25% from its original fullscreen size: PASS, otherwise FAIL.  
 
-PASS, although on very small window sizes, the leftmost toolbar gets hidden away, without possibility for scrolling up and down to reveal it and the question mark icon overlaps other icons on the toolbar.
+PASS, although on very small window sizes, the leftmost toolbar gets hidden away, without possibility for scrolling up and down to reveal it and the question mark icon overlaps other icons on the toolbar.  
+
+
+## Test Case 5()
+
+Test Case ID: 05  
+Test Case writer: Timo Jetsonen  
+Date: 01.02.2015
+
+AMD Phenom(tm) X6 1055T 2.80GHz  
+8Gt RAM  
+Windows 7 64-bit      
+
+Giving boards names over 200 characters long.  
+
+### Pre State:  
+Firefox  
+User: asdf@asdf.fi  
+Pass: jorma666  
+Signed in to Contriboard using above info 
 
