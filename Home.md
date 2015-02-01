@@ -131,5 +131,7 @@ Typing ticket headings over 200 characters long.
 Firefox  
 User: asdf@asdf.fi  
 Pass: jorma666  
-Signed in to Contriboard using above info 
+Signed in to Contriboard using above info.
+At least one board is created.  
 
+### Test Case Steps:
