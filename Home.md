@@ -38,9 +38,9 @@ Selecting multiple boards and opening one of them
 ### Pre State:  
 Firefox  
 User: asdf@asdf.fi  
-Pass: jorma666
-Signed in to Contriboard using above info
-20 different boards created   
+Pass: jorma666  
+Signed in to Contriboard using above info  
+20 different boards created     
 
 ### Test Case Steps: 
 
@@ -50,9 +50,9 @@ Signed in to Contriboard using above info
 4. Check if any of the boards displays
 5. Repeat steps 1-4 10 times
 
-If boards open up and are displayed correctly every time: PASS otherwise FAIL
+If boards open up and are displayed correctly every time: PASS otherwise FAIL  
 
-Test failed 7/10. The board layout freezes and requires log out in order to restore functionality.
+Test failed 7/10. The board layout freezes and requires log out in order to restore functionality.  
 
 ## Test Case 3()
 
@@ -60,18 +60,18 @@ Test Case ID: 03
 Test Case writer: Timo Jetsonen  
 Date: 01.02.2015
 
-AMD Phenom(tm) X6 1055T 2.80GHz
-8Gt RAM
-Windows 7 64-bit
+AMD Phenom(tm) X6 1055T 2.80GHz  
+8Gt RAM  
+Windows 7 64-bit  
 
-Creating ticket with 2 simultaneously logged in users
+Creating ticket with 2 simultaneously logged in users  
 
 ### Pre State:  
 Firefox  
 User: asdf@asdf.fi  
-Pass: jorma666
-2 users signed in to Contriboard using above info
-1 board created   
+Pass: jorma666  
+2 users signed in to Contriboard using above info  
+1 board created     
 
 ### Test Case Steps: 
 
