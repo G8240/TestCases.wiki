@@ -87,7 +87,7 @@ If the ticket appears correctly on the board everytime: PASS, otherwise FAIL
 
 PASS  
 
-## Test Case 4()
+## Test Case 4(PASSED)
 
 Test Case ID: 04  
 Test Case writer: Timo Jetsonen  
@@ -106,7 +106,11 @@ Pass: jorma666
 Signed in to Contriboard using above info  
 
 ### Test Case Steps:
-1. Click your browser to windowed mode by pressing the middle top right button on firefox  
+1. Click your browser to windowed mode by pressing the middle top right button on firefox.    
 2. Drag the edges of your browser to make it around 50% of fullscreen size and observe changes in the layout.  
-3. Drag the edges again to make it even smaller horizontally and vertically and again observe the changes in the layout.
-4. 
+3. Drag the edges again to make it even smaller horizontally and vertically and again observe the changes in the layout.  
+
+If the layout stays in comprehensible order considering the placement of elements, at least on 25% from its original fullscreen size: PASS, otherwise FAIL.  
+
+PASS, although on very small window sizes, the leftmost toolbar gets hidden away, without possibility for scrolling up and down to reveal it and the question mark icon overlaps other icons on the toolbar.
+
