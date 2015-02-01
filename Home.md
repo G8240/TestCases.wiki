@@ -137,4 +137,6 @@ At least one board is created.
 ### Test Case Steps:
 
 1. Select one board by clicking in the middle of it in order to display it.
-2. 
+2. User clicks the Create Ticket button located in upper right corner of the layout. 
+3. Type into the heading field a text over 200 characters long and press Create button.
+4. 
