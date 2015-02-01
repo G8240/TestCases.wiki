@@ -21,7 +21,9 @@ Pass: jorma666
 7. Repeat steps four and five 20 times each
 8. Check if correct boards are displayed as search result
 
-If all search results are correct: PASS , otherwise: FAIL
+If all search results are correct: PASS , otherwise: FAIL  
+
+PASS
   
 ## Test Case 2(FAILED 7/10)
 
@@ -75,7 +77,10 @@ Pass: jorma666
 
 ### Test Case Steps: 
 
-1.Both users click in the middle of the same board to select and open it.  
-2.One of the 2 users clicks the Create Ticket button located in upper right corner of the layout.  
-3.The user names the ticket as he/she likes and presses Create button.  
-4. 
+1. Both users click in the middle of the same board to select and open it.  
+2. One of the 2 users clicks the Create Ticket button located in upper right corner of the layout.  
+3. The user names the ticket as he/she likes and presses Create button.  
+4. The user who did not create the ticket refreshes the browser window to see if the ticket is displayed in the board.  
+5. Repeat steps 2-5 10 times. 
+
+If the ticket appears correctly on the board everytime: PASS, otherwise FAIL
