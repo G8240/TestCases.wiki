@@ -31,9 +31,9 @@ Date: 01.02.2015
 
 AMD Phenom(tm) X6 1055T 2.80GHz  
 8Gt RAM  
-Windows 7 64-bit  
+Windows 7 64-bit      
 
-Selecting multiple boards and opening one of them
+Selecting multiple boards and opening one of them  
 
 ### Pre State:  
 Firefox  
