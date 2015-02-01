@@ -143,4 +143,4 @@ At least one board is created.
 
 If the ticket appears and is displayed properly without any problems: PASS , otherwise FAIL.  
 
-FAILED, if the heading includes spaces, the text is properly shortened and cut, but when the heading has no spaces, it escapes the ticket element everytime.     
+FAILED, if the heading includes spaces, the text is properly shortened and cut, but when the heading has no spaces, it escapes the ticket element everytime. For example, if the title is a one long compund word over 30 characters long, this might be a problem.        
