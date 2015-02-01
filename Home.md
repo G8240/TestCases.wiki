@@ -125,7 +125,7 @@ AMD Phenom(tm) X6 1055T 2.80GHz
 8Gt RAM  
 Windows 7 64-bit      
 
-Giving boards names over 200 characters long.  
+Typing ticket headings over 200 characters long.  
 
 ### Pre State:  
 Firefox  
