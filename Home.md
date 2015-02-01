@@ -1,4 +1,4 @@
-## Test Case 1
+## Test Case 1(Passed)
 
 Test Case ID: 01  
 Test Case writer: Timo Jetsonen  
