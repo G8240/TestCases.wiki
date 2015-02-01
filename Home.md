@@ -75,7 +75,7 @@ Pass: jorma666
 
 ### Test Case Steps: 
 
-1.Both users click in the middle of the same board to select and open it.
-2.One of the 2 users clicks the Create Ticket button located in upper right corner of the layout.
-3.The user names the ticket as he/she likes and presses Create button.
+1.Both users click in the middle of the same board to select and open it.  
+2.One of the 2 users clicks the Create Ticket button located in upper right corner of the layout.  
+3.The user names the ticket as he/she likes and presses Create button.  
 4. 
