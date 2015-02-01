@@ -135,3 +135,6 @@ Signed in to Contriboard using above info.
 At least one board is created.  
 
 ### Test Case Steps:
+
+1. Select one board by clicking in the middle of it in order to display it.
+2. 
