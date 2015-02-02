@@ -172,6 +172,28 @@ Signed in to Contriboard using above info.
 
 If overly long board names are cut properly every time and they dont escape the element: PASS , otherwise FAIL.  
 
+## Test Case 6(PASSED)
+
+Test Case ID: 06  
+Test Case writer: Timo Jetsonen  
+Date: 02.02.2015
+
+AMD Phenom(tm) X6 1055T 2.80GHz  
+8Gt RAM  
+Windows 7 64-bit      
+
+Naming boards ~200 characters long.   
+
+### Pre State:  
+Firefox  
+User: asdf@asdf.fi  
+Pass: jorma666  
+Signed in to Contriboard using above info.  
+
+### Test Case Steps:  
+
+1.  
+
 ## Test Case 8(FAILED)
 
 Test Case ID: 08  
