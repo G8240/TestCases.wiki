@@ -143,4 +143,26 @@ At least one board is created.
 
 If the ticket appears and is displayed properly without any problems: PASS , otherwise FAIL.  
 
-FAILED, if the heading includes spaces, the text is properly shortened and cut, but when the heading has no spaces, it escapes the ticket element everytime. For example, if the title is a one long compund word over 30 characters long, this might be a problem.        
+FAILED, if the heading includes spaces, the text is properly shortened and cut, but when the heading has no spaces, it escapes the ticket element everytime. For example, if the title is a one long compund word over 30 characters long, this might be a problem.  
+
+## Test Case 6()
+
+Test Case ID: 06  
+Test Case writer: Timo Jetsonen  
+Date: 02.02.2015
+
+AMD Phenom(tm) X6 1055T 2.80GHz  
+8Gt RAM  
+Windows 7 64-bit      
+
+Naming boards ~200 characters long.   
+
+### Pre State:  
+Firefox  
+User: asdf@asdf.fi  
+Pass: jorma666  
+Signed in to Contriboard using above info.  
+
+### Test Case Steps:  
+
+1.      
