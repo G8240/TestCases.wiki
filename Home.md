@@ -217,7 +217,8 @@ Deleting multiple boards at the same time, after backing out from deleting optio
 ### Pre State:  
 Firefox  
 User: asdf@asdf.fi  
-Pass: jorma666  
+Pass: jorma666 
+Signed in to Contriboard using above info.   
 At least 5 boards created  
   
 ### Test Case Steps:
@@ -260,7 +261,7 @@ Firefox
 
 If registeration fails every time and the special characters are escaped properly each time: PASS , otherwise FAILED.  
 
-FAILED: Atleast characters * ,( , / , + , % , & , ; got through. 
+FAILED: Atleast characters * ,( , / , + , % , & , ; , < got through. 
 
 ## Test Case 10()
 
@@ -272,15 +273,24 @@ AMD Phenom(tm) X6 1055T 2.80GHz
 8Gt RAM  
 Windows 7 64-bit      
 
-    
+Share functionality testing.    
 
 ### Pre State:  
 Firefox  
 User: asdf@asdf.fi  
-Pass: jorma666  
+Pass: jorma666   
+Signed in to Contriboard using above info.   
  
-  
 ### Test Case Steps:
 
-1. 
+1. Create a board by pressing the create board button and name it as you like.
+2. Select the board by clicking the checkbox on its upper right corner.
+3. Press the note icon on top toolbar.
+4. Press generate button.
+5. Press copy button.
+6. Open new browser window and paste it into the address field with ctrl + v and press enter.
+7. Type asdf@asdf.fi in the username field.
+8. Repeat 10 times.
+
+If the generated link works everytime PASS m otherwise FAIL
         
