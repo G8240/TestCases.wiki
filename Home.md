@@ -172,7 +172,7 @@ Signed in to Contriboard using above info.
 
 If overly long board names are cut properly every time and they dont escape the element: PASS , otherwise FAIL.  
 
-## Test Case 6(PASSED)
+## Test Case 7(PASSED)
 
 Test Case ID: 06  
 Test Case writer: Timo Jetsonen  
@@ -182,13 +182,14 @@ AMD Phenom(tm) X6 1055T 2.80GHz
 8Gt RAM  
 Windows 7 64-bit      
 
-Naming boards ~200 characters long.   
+Testing magnet feature functionality with 2 simultaneous users.  
 
 ### Pre State:  
 Firefox  
 User: asdf@asdf.fi  
 Pass: jorma666  
-Signed in to Contriboard using above info.  
+Signed in to Contriboard using above info.
+At least one board created.  
 
 ### Test Case Steps:  
 
