@@ -234,7 +234,7 @@ If you successfully delete the 2 selected boards every time: PASS , otherwise FA
 
 FAIL: After returning to the board view and selecting the 2 originally selected boards, the trash can icon disappears. You can refresh the page and the problem is solved or you can delete them one by one, but you cannot delete them together.  
 
-## Test Case 9()
+## Test Case 9(FAILED)
 
 Test Case ID: 09  
 Test Case writer: Timo Jetsonen  
@@ -253,10 +253,12 @@ Firefox
 
 1. Press register on Contriboard login screen.
 2. Type into the email field something@something.com
-3. Type special characters into the password field, for example: some§thing£
+3. Type special characters into the password field, for example: some§thing£ , atleast 8 characters
 4. Type the same text for the Confirm password field.
 5. Press register button.
 6. Repeat these steps 10 times while using different inputs, containing special characters, for the password fields.
 
-If registeration fails every time and the special characters are escaped properly each time: PASS , otherwise FAILED.    
+If registeration fails every time and the special characters are escaped properly each time: PASS , otherwise FAILED.  
+
+FAILED: Atleast characters * ,( , / , + , % , & , ; got through.  
         
