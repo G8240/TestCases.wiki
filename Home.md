@@ -182,15 +182,20 @@ AMD Phenom(tm) X6 1055T 2.80GHz
 8Gt RAM  
 Windows 7 64-bit      
 
-   
+Testing magnet feature functionality with two simultaneous users.     
 
 ### Pre State:  
 Firefox  
 User: asdf@asdf.fi  
 Pass: jorma666  
-Signed in to Contriboard using above info.  
+Signed in to Contriboard using above info.
+At least one board created with scrum template.  
 
 ### Test Case Steps:
 
-1.  
+1. One of the users creates a new ticket by pressing Create ticket button on top right of the board layout.
+2. Same user now clicks the magnet icon on the top toolbar.
+3. This user now moves the ticket into random position on the board.
+4. The other user refreshes his/hers browser window while in the same view as the other user.
+5. Repeat ticket creation and positioning with magnet function, alternating between users, 10 times. 
         
