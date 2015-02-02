@@ -172,7 +172,7 @@ Signed in to Contriboard using above info.
 
 If overly long board names are cut properly every time and they dont escape the element: PASS , otherwise FAIL.  
 
-## Test Case 8()
+## Test Case 8(FAILED)
 
 Test Case ID: 08  
 Test Case writer: Timo Jetsonen  
@@ -182,22 +182,25 @@ AMD Phenom(tm) X6 1055T 2.80GHz
 8Gt RAM  
 Windows 7 64-bit      
 
-    
+Deleting multiple boards at the same time, after backing out from deleting option.    
 
 ### Pre State:  
 Firefox  
 User: asdf@asdf.fi  
 Pass: jorma666  
+At least 5 boards created  
   
 ### Test Case Steps:
 
-1. One of the users creates a new ticket by pressing Create ticket button on top right of the board layout and names it as he/she likes.
-2. Same user now clicks the magnet icon on the top toolbar.
-3. This user now moves the ticket into random position on the board.
-4. The other user refreshes his/hers browser window while in the same view as the other user.
-5. Repeat ticket creation and positioning with magnet function, alternating between users, 10 times.  
+1. Select 2 random boards by clicking the check icon on each of them.
+2. Press the trashcan icon on the top toolbar. 
+3. Click the cross to back out from the deleting option.
+4. Open one of the other boards by clicking it on the center.
+5. Close the board you opened by pressing Boards button on left toolbar and return to the main board view.
+6. Select the 2 boards you previously selected and try to delete them.
+7. Repeat 10 times(create more boards if needed by pressing the create board button).
 
-If the placement of the ticket is displayed correctly to both users with each refresh: PASS , otherwise FAIL.  
+If you successfully delete the 2 selected boards every time: PASS , otherwise FAIL.    
 
-  
+FAIL: After returning to the board view and selecting the 2 originally selected boards, the trash can icon disappears. You can refresh the page and the problem is solved or you can delete them one by one, but you cannot delete them together.   
         
