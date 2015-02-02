@@ -260,5 +260,27 @@ Firefox
 
 If registeration fails every time and the special characters are escaped properly each time: PASS , otherwise FAILED.  
 
-FAILED: Atleast characters * ,( , / , + , % , & , ; got through.  
+FAILED: Atleast characters * ,( , / , + , % , & , ; got through. 
+
+## Test Case 10()
+
+Test Case ID: 10  
+Test Case writer: Timo Jetsonen  
+Date: 02.02.2015
+
+AMD Phenom(tm) X6 1055T 2.80GHz  
+8Gt RAM  
+Windows 7 64-bit      
+
+    
+
+### Pre State:  
+Firefox  
+User: asdf@asdf.fi  
+Pass: jorma666  
+ 
+  
+### Test Case Steps:
+
+1. 
         
