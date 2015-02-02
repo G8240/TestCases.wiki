@@ -263,7 +263,7 @@ If registeration fails every time and the special characters are escaped properl
 
 FAILED: Atleast characters * ,( , / , + , % , & , ; , < got through. 
 
-## Test Case 10()
+## Test Case 10(PASSED)
 
 Test Case ID: 10  
 Test Case writer: Timo Jetsonen  
