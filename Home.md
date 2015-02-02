@@ -170,4 +170,27 @@ Signed in to Contriboard using above info.
 3. Create new board again and this time dont use spaces.
 4. Repeat steps 1-3 by creating 5 without and 5 names with spaces.  
 
-If overly long board names are cut properly every time and they dont escape the element: PASS , otherwise FAIL.        
+If overly long board names are cut properly every time and they dont escape the element: PASS , otherwise FAIL.  
+
+## Test Case 7()
+
+Test Case ID: 07  
+Test Case writer: Timo Jetsonen  
+Date: 02.02.2015
+
+AMD Phenom(tm) X6 1055T 2.80GHz  
+8Gt RAM  
+Windows 7 64-bit      
+
+   
+
+### Pre State:  
+Firefox  
+User: asdf@asdf.fi  
+Pass: jorma666  
+Signed in to Contriboard using above info.  
+
+### Test Case Steps:
+
+1.  
+        
