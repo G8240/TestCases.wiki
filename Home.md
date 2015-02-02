@@ -145,7 +145,7 @@ If the ticket appears and is displayed properly without any problems: PASS , oth
 
 FAILED, if the heading includes spaces, the text is properly shortened and cut, but when the heading has no spaces, it escapes the ticket element everytime. For example, if the title is a one long compund word over 30 characters long, this might be a problem.  
 
-## Test Case 6()
+## Test Case 6(PASSED)
 
 Test Case ID: 06  
 Test Case writer: Timo Jetsonen  
@@ -165,4 +165,9 @@ Signed in to Contriboard using above info.
 
 ### Test Case Steps:  
 
-1.      
+1. Create new board by clicking the Create board icon on top right corner.
+2. Type into the text field a board name ~200 characters long with spaces and press Create.
+3. Create new board again and this time dont use spaces.
+4. Repeat steps 1-3 by creating 5 without and 5 names with spaces.  
+
+If overly long board names are cut properly every time and they dont escape the element: PASS , otherwise FAIL.        
