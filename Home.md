@@ -232,5 +232,27 @@ At least 5 boards created
 
 If you successfully delete the 2 selected boards every time: PASS , otherwise FAIL.    
 
-FAIL: After returning to the board view and selecting the 2 originally selected boards, the trash can icon disappears. You can refresh the page and the problem is solved or you can delete them one by one, but you cannot delete them together.   
+FAIL: After returning to the board view and selecting the 2 originally selected boards, the trash can icon disappears. You can refresh the page and the problem is solved or you can delete them one by one, but you cannot delete them together.  
+
+## Test Case 9()
+
+Test Case ID: 09  
+Test Case writer: Timo Jetsonen  
+Date: 02.02.2015
+
+AMD Phenom(tm) X6 1055T 2.80GHz  
+8Gt RAM  
+Windows 7 64-bit      
+
+    
+
+### Pre State:  
+Firefox  
+User: asdf@asdf.fi  
+Pass: jorma666  
+ 
+  
+### Test Case Steps:
+
+1.   
         
