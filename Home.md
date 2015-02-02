@@ -174,7 +174,7 @@ If overly long board names are cut properly every time and they dont escape the 
 
 ## Test Case 7(PASSED)
 
-Test Case ID: 06  
+Test Case ID: 07  
 Test Case writer: Timo Jetsonen  
 Date: 02.02.2015
 
@@ -193,7 +193,14 @@ At least one board created.
 
 ### Test Case Steps:  
 
-1.  
+1. Both users select the same board by clicking in the center of it.
+2. One of the users creates a new ticket by pressing the Create ticket button and names it.
+3. The same user presses the magnet icon on the top toolbar.
+4. This user now moves the ticket to a random position on the board.
+5. The other user refreshes his/hers browser window.
+6. Repeat 10 times alternating between users.
+
+If boards are displayed at the right position for both users every time: PASS , otherwise FAIL.  
 
 ## Test Case 8(FAILED)
 
