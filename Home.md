@@ -244,15 +244,19 @@ AMD Phenom(tm) X6 1055T 2.80GHz
 8Gt RAM  
 Windows 7 64-bit      
 
-    
+Escaping special characters in password field, while registering to Contriboard.    
 
 ### Pre State:  
 Firefox  
-User: asdf@asdf.fi  
-Pass: jorma666  
  
-  
 ### Test Case Steps:
 
-1.   
+1. Press register on Contriboard login screen.
+2. Type into the email field something@something.com
+3. Type special characters into the password field, for example: some§thing£
+4. Type the same text for the Confirm password field.
+5. Press register button.
+6. Repeat these steps 10 times while using different inputs, containing special characters, for the password fields.
+
+If registeration fails every time and the special characters are escaped properly each time: PASS , otherwise FAILED.    
         
