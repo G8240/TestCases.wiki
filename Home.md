@@ -172,9 +172,9 @@ Signed in to Contriboard using above info.
 
 If overly long board names are cut properly every time and they dont escape the element: PASS , otherwise FAIL.  
 
-## Test Case 7(PASSED)
+## Test Case 8()
 
-Test Case ID: 07  
+Test Case ID: 08  
 Test Case writer: Timo Jetsonen  
 Date: 02.02.2015
 
@@ -182,15 +182,13 @@ AMD Phenom(tm) X6 1055T 2.80GHz
 8Gt RAM  
 Windows 7 64-bit      
 
-Testing magnet feature functionality with two simultaneous users.     
+    
 
 ### Pre State:  
 Firefox  
 User: asdf@asdf.fi  
 Pass: jorma666  
-Signed in to Contriboard using above info.
-At least one board created with scrum template.  
-
+  
 ### Test Case Steps:
 
 1. One of the users creates a new ticket by pressing Create ticket button on top right of the board layout and names it as he/she likes.
@@ -200,4 +198,6 @@ At least one board created with scrum template.
 5. Repeat ticket creation and positioning with magnet function, alternating between users, 10 times.  
 
 If the placement of the ticket is displayed correctly to both users with each refresh: PASS , otherwise FAIL.  
+
+  
         
