@@ -172,7 +172,7 @@ Signed in to Contriboard using above info.
 
 If overly long board names are cut properly every time and they dont escape the element: PASS , otherwise FAIL.  
 
-## Test Case 7()
+## Test Case 7(PASSED)
 
 Test Case ID: 07  
 Test Case writer: Timo Jetsonen  
@@ -193,9 +193,11 @@ At least one board created with scrum template.
 
 ### Test Case Steps:
 
-1. One of the users creates a new ticket by pressing Create ticket button on top right of the board layout.
+1. One of the users creates a new ticket by pressing Create ticket button on top right of the board layout and names it as he/she likes.
 2. Same user now clicks the magnet icon on the top toolbar.
 3. This user now moves the ticket into random position on the board.
 4. The other user refreshes his/hers browser window while in the same view as the other user.
-5. Repeat ticket creation and positioning with magnet function, alternating between users, 10 times. 
+5. Repeat ticket creation and positioning with magnet function, alternating between users, 10 times.  
+
+If the placement of the ticket is displayed correctly to both users with each refresh: PASS , otherwise FAIL.  
         
