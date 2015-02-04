@@ -363,7 +363,7 @@ AMD Phenom(tm) X6 1055T 2.80GHz
 8Gt RAM  
 Windows 7 64-bit      
 
-Testing layout functionality, concerning selecting boards.  
+Testing layout functionality(Firefox), concerning selecting boards.  
 
 ### Pre State:  
 Firefox  
@@ -383,7 +383,7 @@ If trashcan and note icons appear on the top toolbar in step 5: PASS, otherwise 
 
 FAILED: Icons disappear everytime, because the site thinks the board is selected, when it is not and vise versa.  
 
-## Test Case 14()
+## Test Case 14(FAILED)
 
 Test Case ID: 14  
 Test Case writer: Timo Jetsonen  
@@ -393,6 +393,7 @@ AMD Phenom(tm) X6 1055T 2.80GHz
 8Gt RAM  
 Windows 7 64-bit      
 
+Testing layout functionality(Chrome), concerning selecting boards.  
 
 
 ### Pre State:  
@@ -404,5 +405,15 @@ Signed in to Contriboard using above info
 
 ### Test Case Steps: 
 
-1.
+1.Create board by pressing the Create board button on top right corner and name it as you like and press Create.
+2. Select the board with the check icon.
+3. Click the board on the middle of it to open it.
+4. Press Boards on the left toolbar.
+5. Select the same board again with the check icon.
+6. Repeat these steps 10 times.
+
+If trashcan and note icons appear on the top toolbar in step 5: PASS, otherwise FAILED.  
+
+FAILED: Icons disappear everytime, because the site thinks the board is selected, when it is not and vise versa.  
+
         
