@@ -381,5 +381,28 @@ Pass: jorma666
 
 If trashcan and note icons appear on the top toolbar in step 5: PASS, otherwise FAILED.  
 
-FAILED: Icons disappear everytime, because the site thinks the board is selected, when it is not and vise versa.
+FAILED: Icons disappear everytime, because the site thinks the board is selected, when it is not and vise versa.  
+
+## Test Case 14()
+
+Test Case ID: 14  
+Test Case writer: Timo Jetsonen  
+Date: 04.02.2015
+
+AMD Phenom(tm) X6 1055T 2.80GHz  
+8Gt RAM  
+Windows 7 64-bit      
+
+
+
+### Pre State:  
+Firefox  
+User: asdf@asdf.fi  
+Pass: jorma666  
+Signed in to Contriboard using above info  
+
+
+### Test Case Steps: 
+
+1.
         
