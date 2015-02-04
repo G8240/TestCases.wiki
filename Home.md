@@ -353,7 +353,7 @@ Signed in to Contriboard using above info.
 
 If correct board shows up with changed name everytime: PASS otherwise FAIL.  
 
-## Test Case 13()
+## Test Case 13(FAILED)
 
 Test Case ID: 13 
 Test Case writer: Timo Jetsonen  
@@ -396,7 +396,7 @@ Windows 7 64-bit
 
 
 ### Pre State:  
-Firefox  
+Chrome  
 User: asdf@asdf.fi  
 Pass: jorma666  
 Signed in to Contriboard using above info  
