@@ -351,5 +351,7 @@ Signed in to Contriboard using above info.
 9. Type asdf@asdf.fi and click sign in.
 10. Repeat 10 times with different boards.
 
-If correct board shows up with changed name everytime: PASS otherwise FAIL. 
+If correct board shows up with changed name everytime: PASS otherwise FAIL.  
+
+ 
         
