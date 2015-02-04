@@ -245,7 +245,7 @@ AMD Phenom(tm) X6 1055T 2.80GHz
 8Gt RAM  
 Windows 7 64-bit      
 
-Escaping special characters in password field, while registering to Contriboard.    
+Escaping critical special characters in password field, while registering to Contriboard.    
 
 ### Pre State:  
 Firefox  
@@ -294,7 +294,7 @@ Signed in to Contriboard using above info.
 
 If the generated link works everytime PASS m otherwise FAIL  
 
-## Test Case 11(PASSED)
+## Test Case 11(PASSED, beacause most critical <>, ; and "" are escaped )
 
 Test Case ID: 11  
 Test Case writer: Timo Jetsonen  
@@ -304,7 +304,7 @@ AMD Phenom(tm) X6 1055T 2.80GHz
 8Gt RAM  
 Windows 7 64-bit      
 
-Escaping special characters in email field, while registering to Contriboard.    
+Escaping cricital special characters in email field, while registering to Contriboard.    
 
 ### Pre State:  
 Firefox  
