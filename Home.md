@@ -320,7 +320,7 @@ Firefox
 
 If registeration fails every time and the special characters are escaped properly each time: PASS , otherwise FAILED.  
 
-## Test Case 12()
+## Test Case 12(PASSED)
 
 Test Case ID: 12  
 Test Case writer: Timo Jetsonen  
@@ -330,7 +330,7 @@ AMD Phenom(tm) X6 1055T 2.80GHz
 8Gt RAM  
 Windows 7 64-bit      
 
-   
+Editing board name and providing link for another user.   
 
 ### Pre State:  
 Firefox 
@@ -340,5 +340,16 @@ Signed in to Contriboard using above info.
  
 ### Test Case Steps:
 
-1.
+1. Create board by pressing the Create board button on top right corner and name it as you like and press Create.
+2. Select the board with the check icon.
+3. Click the note icon on top toolbar.
+4. Press generate.
+5. Press copy.
+6. Give the board a new name.
+7. Press Save changes.
+8. Open new browser window and paste the generated link into the address bar.
+9. Type asdf@asdf.fi and click sign in.
+10. Repeat 10 times with different boards.
+
+If correct board shows up with changed name everytime: PASS otherwise FAIL. 
         
