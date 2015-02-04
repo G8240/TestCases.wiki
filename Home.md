@@ -294,7 +294,7 @@ Signed in to Contriboard using above info.
 
 If the generated link works everytime PASS m otherwise FAIL  
 
-## Test Case 11(PASSED, beacause most critical <>, ; and "" are escaped )
+## Test Case 11(PASSED, because most critical <>, ; and "" are escaped )
 
 Test Case ID: 11  
 Test Case writer: Timo Jetsonen  
@@ -318,5 +318,27 @@ Firefox
 5. Press register button.
 6. Repeat these steps 10 times while using different inputs, containing special characters, for the email field.
 
-If registeration fails every time and the special characters are escaped properly each time: PASS , otherwise FAILED.
+If registeration fails every time and the special characters are escaped properly each time: PASS , otherwise FAILED.  
+
+## Test Case 12()
+
+Test Case ID: 12  
+Test Case writer: Timo Jetsonen  
+Date: 04.02.2015
+
+AMD Phenom(tm) X6 1055T 2.80GHz  
+8Gt RAM  
+Windows 7 64-bit      
+
+   
+
+### Pre State:  
+Firefox 
+User: asdf@asdf.fi  
+Pass: jorma666   
+Signed in to Contriboard using above info.  
+ 
+### Test Case Steps:
+
+1.
         
