@@ -416,7 +416,7 @@ If trashcan and note icons appear on the top toolbar in step 5: PASS, otherwise 
 
 FAILED: Icons disappear everytime, because the site thinks the board is selected, when it is not and vise versa.  
 
-## Test Case 15()
+## Test Case 15(PASSED)
 
 Test Case ID: 15  
 Test Case writer: Timo Jetsonen  
@@ -426,18 +426,24 @@ AMD Phenom(tm) X6 1055T 2.80GHz
 8Gt RAM  
 Windows 7 64-bit      
 
-
+Verifying information stored in website cookies is not in readable format.  
 
 
 ### Pre State:  
-Chrome  
+Firefox 
 User: asdf@asdf.fi  
 Pass: jorma666  
-Signed in to Contriboard using above info  
-
-
+ 
 ### Test Case Steps: 
 
-1.    
+1. Sign in to Contriboard using pre state info.
+2. Press the icon with three lines on your firefox browser.
+3. Select settings/asetukset.
+4. Select security/tietosuoja.
+5. Click show cookies/näytä evästeet.
+6. Type contriboard to the search field.
+7. Check if the content of the cookies are in readable format.
+
+If content is in non-readable format: PASS , otherwise FAIL   
 
         
