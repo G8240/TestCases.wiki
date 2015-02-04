@@ -353,25 +353,7 @@ Signed in to Contriboard using above info.
 
 If correct board shows up with changed name everytime: PASS otherwise FAIL.  
 
- ## Test Case 13()
+  
 
-Test Case ID: 13  
-Test Case writer: Timo Jetsonen  
-Date: 04.02.2015
 
-AMD Phenom(tm) X6 1055T 2.80GHz  
-8Gt RAM  
-Windows 7 64-bit      
-
-Editing board name and providing link for another user.   
-
-### Pre State:  
-Firefox 
-User: asdf@asdf.fi  
-Pass: jorma666   
-Signed in to Contriboard using above info.  
- 
-### Test Case Steps:
-
-1.
         
