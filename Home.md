@@ -292,5 +292,31 @@ Signed in to Contriboard using above info.
 7. Type asdf@asdf.fi in the username field.
 8. Repeat 10 times.
 
-If the generated link works everytime PASS m otherwise FAIL
+If the generated link works everytime PASS m otherwise FAIL  
+
+## Test Case 11(PASSED)
+
+Test Case ID: 11  
+Test Case writer: Timo Jetsonen  
+Date: 04.02.2015
+
+AMD Phenom(tm) X6 1055T 2.80GHz  
+8Gt RAM  
+Windows 7 64-bit      
+
+Escaping special characters in email field, while registering to Contriboard.    
+
+### Pre State:  
+Firefox  
+ 
+### Test Case Steps:
+
+1. Press register on Contriboard login screen.
+2. Type special characters into the email field for example: some;thing@something.com
+3. Type something into the password field, atleast 8 characters
+4. Type the same text for the Confirm password field.
+5. Press register button.
+6. Repeat these steps 10 times while using different inputs, containing special characters, for the email field.
+
+If registeration fails every time and the special characters are escaped properly each time: PASS , otherwise FAILED.
         
